@@ -1,0 +1,4 @@
+/target
+.freehand-session/
+*.tmp
+.DS_Store

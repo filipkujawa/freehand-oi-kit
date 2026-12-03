@@ -1,0 +1,30 @@
+[package]
+name = "freehand-oi-kit"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+readme = "README.md"
+publish = false
+description = "Microsoft Research's FreeHand agent harness rebuilt on oi-kit"
+
+[dependencies]
+anyhow = "1"
+async-trait = "0.1"
+chrono = "0.4"
+clap = { version = "4", features = ["derive", "env"] }
+futures = "0.3"
+oi-kit-agent = "=0.1.0-alpha.16"
+oi-kit-context-management = "=0.1.0-alpha.16"
+oi-kit-provider-types = "=0.1.0-alpha.16"
+oi-kit-providers = { version = "=0.1.0-alpha.16", features = ["rustls-tls"] }
+rmcp = { version = "3.9", default-features = false, features = ["server", "schemars"] }
+schemars = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["io-std", "io-util", "macros", "process", "rt-multi-thread", "signal", "sync", "time"] }
+tokio-util = "0.7"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+tempfile = "3"
